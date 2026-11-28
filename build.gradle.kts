@@ -7,7 +7,7 @@ plugins {
 }
 
 group = "cn.enaium"
-version = "1.0.5+jimmer.${libs.versions.jimmer.get()}"
+version = "1.0.6+jimmer.${libs.versions.jimmer.get()}"
 
 repositories {
     mavenCentral()

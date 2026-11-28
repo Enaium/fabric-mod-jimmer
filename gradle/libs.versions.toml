@@ -1,6 +1,6 @@
 [versions]
-jimmer = "0.12.4"
-loom = "1.18-SNAPSHOT"
+jimmer = "0.12.6"
+loom = "1.19-SNAPSHOT"
 minecraft = "26.3"
 loader = "0.19.5"
 publish = "2.2.1"
